@@ -1,0 +1,6 @@
+{
+  "name": "Peshawar EasyTour AI",
+  "description": "Your Smart Travel Companion — Bilingual AI travel planning agent for Peshawar with functional tool calling, budget comparisons, accessibility filtering, and dynamic rain replanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

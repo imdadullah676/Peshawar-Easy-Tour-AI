@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Arabic", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-emerald-deep: #065f46;
+  --color-emerald-mid: #059669;
+  --color-emerald-soft: #ecfdf5;
+  --color-teal-deep: #0f766e;
+  --color-navy: #0f2744;
+  --color-navy-soft: #1a3b64;
+  --color-cream: #faf8f4;
+  --color-cream-muted: #f2ede3;
+  --color-gold: #c89b3c;
+  --color-gold-deep: #9c7422;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-navy);
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    font-family: "Noto Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  h1, h2 {
+    font-family: var(--font-display);
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4 {
+    font-family: "Noto Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+    line-height: 1.45;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.image-skeleton {
+  background: linear-gradient(90deg, #ede8de 25%, #f7f4ee 50%, #ede8de 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
